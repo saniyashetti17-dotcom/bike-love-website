@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>8 January 2025 💖🏍️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="lockScreen">
+  <div class="lockBox">
+    <h1>For My Favourite Rider ❤️🏍️</h1>
+    <p>Enter Password</p>
+    <input type="password" id="pass" placeholder="Password">
+    <button onclick="checkPass()">Unlock ❤️</button>
+  </div>
+</div>
+
+<div id="mainContent">
+
+  <video autoplay muted loop playsinline id="bgVideo">
+    <source src="video/ride.mp4" type="video/mp4">
+  </video>
+
+  <div class="overlay"></div>
+
+  <audio id="song" loop>
+    <source src="music/song.mp3" type="audio/mpeg">
+  </audio>
+
+  <button class="musicBtn" onclick="toggleMusic()">🎵 Play Song</button>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h1>8 January 2025 💖🏍️</h1>
+    <h2 id="text"></h2>
+
+    <!-- 🔥 NEW CINEMATIC CARD (gap fix) -->
+    <div class="hero-card">
+      <p>The day your dream bike came home…</p>
+      <p>and my favourite rider smiled the brightest ❤️</p>
+      <span>Since then, every road feels like a memory 🏍️✨</span>
+    </div>
+
+    <button onclick="showPopup()">Open Surprise 🎁</button>
+  </section>
+
+  <!-- PHOTOS -->
+  <section class="photos">
+
+    <h2>My Favourite Person ❤️</h2>
+    <div class="grid">
+      <div class="card"><img src="images/bf1.jpg"><p>That calm pose… my favourite view forever ❤️</p></div>
+      <div class="card"><img src="images/bf2.jpg"><p>Golden hour, bike, and my favourite rider 🌅</p></div>
+      <div class="card"><img src="images/bf3.jpg"><p>Retro vibes, late nights, real feelings 💫</p></div>
+      <div class="card"><img src="images/bf4.jpg"><p>Style, attitude, and my whole heart 😍</p></div>
+    </div>
+
+    <h2>His Bike Love 🏍️</h2>
+    <div class="grid">
+      <div class="card"><img src="images/bike1.jpg"><p>Night rides and silent thoughts 🌙</p></div>
+      <div class="card"><img src="images/bike2.jpg"><p>Even flowers admire his ride 🌸🏍️</p></div>
+      <div class="card"><img src="images/bike3.jpg"><p>Dark nights, brighter headlights ✨</p></div>
+      <div class="card"><img src="images/bike4.jpg"><p>Every kilometer tells a story 🛣️</p></div>
+      <div class="card"><img src="images/bike5.jpg"><p>That black beauty stole his heart 🖤</p></div>
+      <div class="card"><img src="images/bike6.jpg"><p>Royal look, royal memories 🏍️</p></div>
+    </div>
+
+    <h2>First Bike Memories 💖</h2>
+    <div class="grid">
+      <div class="card"><img src="images/memory1.jpg"><p>The first day she became yours — 8 January 2025 ❤️</p></div>
+      <div class="card"><img class="fit-full" src="images/memory2.jpg"><p>That showroom smile… pure happiness 🏍️✨</p></div>
+      <div class="card"><img src="images/memory3.jpg"><p>Sunset, bike, and my favourite rider ❤️</p></div>
+    </div>
+
+  </section>
+
+</div>
+
+<!-- POPUP -->
+<div id="popup">
+  <div class="popupBox">
+    <h2>I Love You ❤️</h2>
+    <p>Your bike may be your dream, but you are my favourite journey forever 🏍️❤️</p>
+    <button onclick="closePopup()">Close</button>
+  </div>
+</div>
+
+<!-- 💌 LOVE LETTER -->
+<section class="love-letter">
+  <div class="letter-card">
+    <h2>💌 A Letter For You</h2>
+
+    <p>
+      Hey love ❤️,<br><br>
+
+      Tujyasobat spend kelelya pratek moment la ek veglach meaning ahe…  
+      you are such a beautiful and cute guy that I want to keep forever in my secret pocket 🏍️✨  
+      
+      Tya first ride pasun aaj paryant…  
+      pratek road, pratek night ride… sagla special ahe 💫  
+      
+      Tu samor astos na… teva sagla perfect vatat ❤️  
+      Silence madhe pan aplyat conversation chalu asto…  
+      
+      Mala fakta ekach sangaych ahe…  
+      <b>tu ahes mhanun sagla beautiful ahe 💕</b>  
+
+      Forever rides… forever us 🫶  
+      
+      <br><br>
+      — Yours always ❤️
+    </p>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
